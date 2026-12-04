@@ -1,0 +1,31 @@
+{
+  "name": "서바이벌 오션 1: 깊은 바다의 항해자",
+  "short_name": "서바이벌 오션",
+  "description": "노란 잠수함을 몰고 초심층에서 심해 비밀기지까지 내려가는 바다 탐험 판타지 1권",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121935",
+  "theme_color": "#121935",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
